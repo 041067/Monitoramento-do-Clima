@@ -1,0 +1,34 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Dependências e artefatos de build
+node_modules/
+vendor/
+dist/
+build/
+coverage/
+
+# Logs e arquivos temporários
+*.log
+logs/
+tmp/
+temp/
+
+# Cache
+.cache/
+.pytest_cache/
+__pycache__/
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
