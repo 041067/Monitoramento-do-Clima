@@ -16,37 +16,27 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-h1 {
-  text-align: center;
-  font-family: Arial, sans-serif;
-  margin-top: 20px;
+.card-group {
+  background-color: transparent;
+  color: white;
   padding: 20px;
-  display: inline-block;
-  background: linear-gradient(90deg, white, rgb(60, 49, 181));
-  background-size: 300% 100%;
-  color: transparent;
-  -webkit-background-clip: text;
-  background-clip: text;
-  animation: moverGradiente 5s ease-in-out infinite alternate;
-}
-
-@keyframes moverGradiente {
-  0% {
-    background-position: 0% 50%;
-  }
-  100% {
-    background-position: 100% 50%;
-  }
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .card {
-  max-width: 360px;
+  background-color: transparent;
+  color: white;
   padding: 20px;
-  border: 1px solid #d0d7de;
   border-radius: 12px;
-  background-color: rgb(22, 2, 245);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  align-items: center;
-  margin: 20px auto;
+}
+
+.card-footer {
+  background-color: rgb(114, 102, 247);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(16, 15, 15, 0.08);
 }
 

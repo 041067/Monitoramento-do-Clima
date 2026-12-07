@@ -108,29 +108,123 @@
     <!-- fim navegação -->
 
     <!-- conteúdo -->
-    <div class="row">
-      <div class="col">
-        <h1><strong>Clima e tempo</strong></h1>
-        <article class="card">
-          <h2>Meteorologia</h2>
-          <p>Recomendações para a segurança e bem-estar durante condições climáticas adversas.</p>
-        </article>
+    <div class="card-group">
+      <div class="card">
+        <img src="img/CL.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Clima e Tempo</h5>
+          <p class="card-text">
+            Recomendações para a segurança e bem-estar durante condições
+            climáticas adversas.
+          </p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Last updated 3 mins ago</small>
+        </div>
       </div>
-      <div class="col">
-        <h1><strong>Previsão do tempo</strong></h1>
-        <article class="card">
-          <h2>Temperatura</h2>
-          <p>Alerta de temperatura extremamente alta ou baixa.</p>
-        </article>
+      <div class="card">
+        <img src="img/pt.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Previsão do Tempo</h5>
+          <p class="card-text">
+            Alerta de temperatura extremamente alta ou baixa em sua região.
+          </p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Last updated 3 mins ago</small>
+        </div>
       </div>
-      <div class="col">
-        <h1><strong>Satélite</strong></h1>
-        <article class="card">
-          <h2>Condições climáticas</h2>
-          <p>Satélite de monitoramento do clima em tempo real.</p>
-        </article>
+      <div class="card">
+        <img src="img/st.jpg" class="card-img-top" alt="..." />
+        <div class="card-body">
+          <h5 class="card-title">Satélite</h5>
+          <p class="card-text">
+            Satélite de monitoramento do clima em tempo real.
+          </p>
+        </div>
+        <div class="card-footer">
+          <small class="text-muted">Last updated 3 mins ago</small>
+        </div>
       </div>
     </div>
     <!-- fim conteúdo -->
+
+    <!-- API geolocalização -->
+    <p id="demo"></p>
+
+    <script>
+      const x = document.getElementById("demo");
+
+      function getLocation() {
+        if (navigator.geolocation) {
+          navigator.geolocation.getCurrentPosition(success, error);
+        } else {
+          x.innerHTML = "Geolocation is not supported by this browser.";
+        }
+      }
+
+      function success(position) {
+        x.innerHTML =
+          "Latitude: " +
+          position.coords.latitude +
+          "<br>Longitude: " +
+          position.coords.longitude;
+      }
+
+      function error() {
+        alert("Sorry, no position available.");
+      }
+
+      getLocation();
+    </script>
+    <!-- fim API geolocalização -->
+
+    <!-- rodapé -->
+    <footer class="bg-1 text-center text-white">
+      <div class="container p-4">
+        <section class="mb-4">
+          <a
+            class="btn btn-outline-light btn-floating m-1"
+            href="#!"
+            role="button"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+
+          <a
+            class="btn btn-outline-light btn-floating m-1"
+            href="#!"
+            role="button"
+            ><i class="fab fa-twitter"></i
+          ></a>
+
+          <a
+            class="btn btn-outline-light btn-floating m-1"
+            href="#!"
+            role="button"
+            ><i class="fab fa-google"></i
+          ></a>
+
+          <a
+            class="btn btn-outline-light btn-floating m-1"
+            href="#!"
+            role="button"
+            ><i class="fab fa-instagram"></i
+          ></a>
+
+          <a
+            class="btn btn-outline-light btn-floating m-1"
+            href="#!"
+            role="button"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+        </section>
+      </div>
+
+      <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2)">
+        © 2026 Copyright:
+        <a class="text-white" href="#">Monitoramento do Clima</a>
+      </div>
+    </footer>
+    <!-- fim rodapé -->
   </body>
 </html>
